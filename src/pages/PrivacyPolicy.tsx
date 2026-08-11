@@ -55,7 +55,7 @@ const PrivacyPolicy = () => {
                             </div>
 
                             <div className="space-y-10">
-                                <section>
+                                <div className="policy-section">
                                     <h2 className="text-xl font-orbitron font-semibold text-white mb-3">
                                         1. Information We Collect
                                     </h2>
@@ -69,9 +69,9 @@ const PrivacyPolicy = () => {
                                         and device information when you interact
                                         with our website.
                                     </p>
-                                </section>
+                                </div>
 
-                                <section>
+                                <div className="policy-section">
                                     <h2 className="text-xl font-orbitron font-semibold text-white mb-3">
                                         2. How We Use Your Information
                                     </h2>
@@ -97,9 +97,9 @@ const PrivacyPolicy = () => {
                                             our platform
                                         </li>
                                     </ul>
-                                </section>
+                                </div>
 
-                                <section>
+                                <div className="policy-section">
                                     <h2 className="text-xl font-orbitron font-semibold text-white mb-3">
                                         3. Sharing Your Information
                                     </h2>
@@ -112,9 +112,9 @@ const PrivacyPolicy = () => {
                                         agree to keep your information
                                         confidential and secure.
                                     </p>
-                                </section>
+                                </div>
 
-                                <section>
+                                <div className="policy-section">
                                     <h2 className="text-xl font-orbitron font-semibold text-white mb-3">
                                         4. Data Security
                                     </h2>
@@ -127,9 +127,9 @@ const PrivacyPolicy = () => {
                                         storage method is completely secure, and
                                         we cannot guarantee absolute security.
                                     </p>
-                                </section>
+                                </div>
 
-                                <section>
+                                <div className="policy-section">
                                     <h2 className="text-xl font-orbitron font-semibold text-white mb-3">
                                         5. Cookies & Tracking
                                     </h2>
@@ -142,9 +142,9 @@ const PrivacyPolicy = () => {
                                         refuse cookies, though some features may
                                         not function properly.
                                     </p>
-                                </section>
+                                </div>
 
-                                <section>
+                                <div className="policy-section">
                                     <h2 className="text-xl font-orbitron font-semibold text-white mb-3">
                                         6. Your Rights
                                     </h2>
@@ -157,9 +157,9 @@ const PrivacyPolicy = () => {
                                         your request as soon as reasonably
                                         possible.
                                     </p>
-                                </section>
+                                </div>
 
-                                <section>
+                                <div className="policy-section">
                                     <h2 className="text-xl font-orbitron font-semibold text-white mb-3">
                                         7. Changes to This Policy
                                     </h2>
@@ -172,9 +172,9 @@ const PrivacyPolicy = () => {
                                         website after changes constitutes
                                         acceptance of the updated policy.
                                     </p>
-                                </section>
+                                </div>
 
-                                <section>
+                                <div className="policy-section">
                                     <h2 className="text-xl font-orbitron font-semibold text-white mb-3">
                                         8. Contact Us
                                     </h2>
@@ -191,7 +191,7 @@ const PrivacyPolicy = () => {
                                         <Mail className="w-4 h-4" />
                                         contact@techton.dev
                                     </a>
-                                </section>
+                                </div>
                             </div>
 
                             <div className="mt-10 pt-6 border-t border-white/10 flex items-center gap-3 text-sm text-gray-500">
