@@ -12,19 +12,19 @@ const communityLogos = [
     image: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=300&q=80",
   },
   {
-    name: "TechHub",
+    name: "ICodeGuru",
     image: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=300&q=80",
   },
   {
-    name: "CodeCamp",
+    name: "BTAJi Crew",
     image: "https://images.unsplash.com/photo-1605810230434-7631ac76ec81?auto=format&fit=crop&w=300&q=80",
   },
   {
-    name: "DevConnect",
+    name: "ReImagine Web",
     image: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=300&q=80",
   },
   {
-    name: "CodeZen",
+    name: "DevConnect",
     image: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=300&q=80",
   },
 ];
