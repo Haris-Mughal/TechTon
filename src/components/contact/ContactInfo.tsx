@@ -38,7 +38,7 @@ const ContactInfo: React.FC = () => {
       
       <div>
         <a 
-          href="https://www.linkedin.com/company/techton-618"
+          href="https://www.linkedin.com/company/techton-live"
           target="_blank"
           rel="noreferrer"
           className="inline-flex items-center space-x-2 text-space-lavender hover:text-white transition-colors"
