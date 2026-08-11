@@ -8,7 +8,8 @@ Built using **React**, **Vite**, **TypeScript**, and **TailwindCSS** — the sit
 ## 🚀 Live Demo
 
 <img src="public/techton-logo.png" alt="TechTon Logo" width="70"/>
-🔗 [Visit the site](https://techton.vercel.app/)
+
+🔗 [Visit the site](https://www.techton.live/)
 
 ---
 
@@ -40,7 +41,7 @@ Built using **React**, **Vite**, **TypeScript**, and **TailwindCSS** — the sit
 ### 5. ✉️ Join Us / Contact
 - Fully working **contact form** with Formspree integration
 - CTA: _“Become a TechTonian”_
-- Link to our official [LinkedIn Page](https://www.linkedin.com/company/techton-618)
+- Link to our official [LinkedIn Page](https://www.linkedin.com/company/techton-live)
 
 ---
 
