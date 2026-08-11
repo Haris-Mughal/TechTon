@@ -1,5 +1,6 @@
 
 import React from 'react';
+import { Link } from 'react-router-dom';
 
 const Footer: React.FC = () => {
   const currentYear = new Date().getFullYear();
@@ -48,7 +49,7 @@ const Footer: React.FC = () => {
         <div className="border-t border-white/5 pt-6 flex flex-col sm:flex-row justify-between items-center text-gray-500 text-sm">
           <p>© {currentYear} TechTon. All rights reserved.</p>
           <div className="flex space-x-6 mt-4 sm:mt-0">
-            <a href="#" className="hover:text-space-lavender transition-colors">Privacy Policy</a>
+            <Link to="/privacy" className="hover:text-space-lavender transition-colors">Privacy Policy</Link>
             <a href="#" className="hover:text-space-lavender transition-colors">Terms</a>
           </div>
         </div>
