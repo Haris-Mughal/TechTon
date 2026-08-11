@@ -73,5 +73,5 @@ This project is open-source and free to use under the [MIT License](LICENSE).
 
 ## 💫 Made with love by  
 **[Haris Mughal](https://www.linkedin.com/in/iamharisahsan/)** – Founder of TechTon  
-MIT² Global Finalist · Harvard Puzzles Winner · Stanford Section Leader
+Stanford Section Leader · Harvard Puzzles Winner · 2x Int'l Hackathon Winner
 
