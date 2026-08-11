@@ -185,11 +185,11 @@ const PrivacyPolicy = () => {
                                         to us.
                                     </p>
                                     <a
-                                        href="mailto:contact@techton.dev"
+                                        href="mailto:contact@techton.live"
                                         className="inline-flex items-center gap-2 text-space-lavender hover:text-white transition-colors"
                                     >
                                         <Mail className="w-4 h-4" />
-                                        contact@techton.dev
+                                        contact@techton.live
                                     </a>
                                 </div>
                             </div>
