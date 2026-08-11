@@ -37,10 +37,10 @@ const Footer: React.FC = () => {
             <div className="text-center md:text-right">
               <h4 className="font-semibold mb-3 text-white text-sm">Connect</h4>
               <ul className="space-y-2 text-sm">
-                <li><a href="#" className="text-gray-400 hover:text-space-lavender transition-colors">Twitter</a></li>
-                <li><a href="#" className="text-gray-400 hover:text-space-lavender transition-colors">LinkedIn</a></li>
-                <li><a href="#" className="text-gray-400 hover:text-space-lavender transition-colors">Discord</a></li>
-                <li><a href="#" className="text-gray-400 hover:text-space-lavender transition-colors">GitHub</a></li>
+                <li><a href="https://x.com/techton_live" target="_blank" rel="noreferrer" className="text-gray-400 hover:text-space-lavender transition-colors">X</a></li>
+                <li><a href="https://www.linkedin.com/company/techton-live/" target="_blank" rel="noreferrer" className="text-gray-400 hover:text-space-lavender transition-colors">LinkedIn</a></li>
+                <li><a href="https://github.com/techton-live" target="_blank" rel="noreferrer" className="text-gray-400 hover:text-space-lavender transition-colors">GitHub</a></li>
+                <li><a href="https://www.facebook.com/techton.live/" target="_blank" rel="noreferrer" className="text-gray-400 hover:text-space-lavender transition-colors">Facebook</a></li>
               </ul>
             </div>
           </div>
